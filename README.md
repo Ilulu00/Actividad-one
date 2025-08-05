@@ -1,2 +1,2 @@
 # Actividad-one
-Primer evento de evaluacion de programacion de software uwu
+Primer evento de evaluacion de programacion de software :D
